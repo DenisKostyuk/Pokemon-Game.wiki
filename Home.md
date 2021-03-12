@@ -5,4 +5,3 @@ In this project we have implemented several classes including an implementation 
 and also some algorithms that work on this graph.
 For more information you can check the implementations of the classes of this project on the right side.
 
-## Thanks, Denis and Avraham.
